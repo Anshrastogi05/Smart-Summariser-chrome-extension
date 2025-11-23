@@ -1,0 +1,15 @@
+{
+  "name": "ai-summariser-chrome-extension-master",
+  "version": "1.0.0",
+  "description": "",
+  "main": "background.js",
+  "scripts": {
+    "dev": "echo \"No dev server needed for this Chrome extension\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1"
+  }
+}
